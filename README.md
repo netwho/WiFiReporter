@@ -1,9 +1,9 @@
 # WiFiReporter
 
-[![Version](https://img.shields.io/badge/version-0.1.1-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.1.2-blue.svg)](CHANGELOG.md)
 [![Status](https://img.shields.io/badge/status-beta-orange.svg)](CHANGELOG.md)
 [![License: GPL v2](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](LICENSE)
-[![Wireshark](https://img.shields.io/badge/Wireshark-4.0%2B-1679A7.svg)](https://www.wireshark.org/)
+[![Wireshark](https://img.shields.io/badge/Wireshark-4.0%2B%20%7C%205.0-1679A7.svg)](https://www.wireshark.org/)
 [![Lua](https://img.shields.io/badge/Lua-5.2%2B-000080.svg)](https://www.lua.org/)
 [![macOS](https://img.shields.io/badge/macOS-10.14%2B-000000.svg?logo=apple)](installers/macos/)
 [![Linux](https://img.shields.io/badge/Linux-Ubuntu%20|%20Fedora%20|%20Arch-FCC624.svg?logo=linux&logoColor=black)](installers/linux/)

@@ -5,6 +5,13 @@ All notable changes to WiFiReporter will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.2] - 2026-12-07
+
+### Changed
+- **Verified with Wireshark 5.0 (Lua 5.5)** - the plugin compiles under Lua 5.5 and loads in
+  Wireshark 5.0.0 without errors; no code changes were needed.
+- **Version** - updated to 0.1.2 in all plugin copies; README badges show Wireshark 4.0+ and 5.0.
+
 ## [0.1.1] - 2026-01-27
 
 ### Added

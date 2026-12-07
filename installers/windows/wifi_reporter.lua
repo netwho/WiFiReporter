@@ -18,7 +18,7 @@ if not gui_enabled() then return end
 
 -- Register plugin info with Wireshark
 set_plugin_info({
-    version = "0.1.1",
+    version = "0.1.2",
     author = "Walter Hofstetter",
     description = "Generate comprehensive WiFi/802.11 analysis reports with charts and PDF export",
     repository = "https://github.com/netwho/WiFiReporter"
